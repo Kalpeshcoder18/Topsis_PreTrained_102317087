@@ -6,8 +6,8 @@ TOPSIS Implementation in Python
 
 **Course:** UCS654 -- Predictive Analytics using Statistics\
 **Assignment:** Assignment-5 (TOPSIS)\
-**Author:** Nimish Agrawal\
-**Roll Number:** 102483077
+**Author:** Kalpesh Paliwal\
+**Roll Number:** 102317087
 
 * * * * *
 
